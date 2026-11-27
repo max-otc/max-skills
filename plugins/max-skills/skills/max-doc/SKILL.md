@@ -217,6 +217,12 @@ For reader-facing docs, help pages and explainers: second person, question-heade
 
 Context, click-path, outcome and its branch. Not a paragraph about how desks "always" work.
 
+## Optional author profiles
+
+Use an optional author profile only when the request names another writer whose published work should shape the voice. Keep Max Doc’s reader-first rules. For Jake-style whitepapers, Jake-writing remains the default; the market-maker register still takes priority for formal market-maker documents.
+
+Save each profile as `voice-profile-<author>.md` in the documentation project. Record each public source with its title, date, URL, and short verbatim excerpts. State voice traits as observable, falsifiable rules, each tied to an excerpt; do not infer personality or intent. Test the profile on sample pages and ask the author to review them. Revise the profile before using it as guidance.
+
 ## Diagrams
 
 Add one only where a visual carries what a sentence can't (a flow, a sequence, a branch, a hierarchy) and the prose does not already show it. Grammar:
